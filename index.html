@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Farmácia Popular</title>
+<link rel="stylesheet" href="css/dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+</head>
+<body>
+<div class="container">
+<div class="header"><div class="title"><h1>Dashboard — Farmácia Popular</h1><p>Acompanhamento da evolução mensal</p></div><div class="badge" id="badge">Carregando...</div></div>
+<div class="filters"><label for="mes">Filtrar mês:</label><select id="mes"><option>Carregando...</option></select></div>
+<div class="cards">
+<div class="card"><div class="label" id="labelClientes">Clientes Farmácia Popular</div><div class="value" id="clientes">—</div><div class="delta" id="clientesInfo">—</div></div>
+<div class="card"><div class="label" id="labelMulticanal">Clientes FP + outras</div><div class="value" id="multicanal">—</div><div class="delta" id="multicanalInfo">—</div></div>
+<div class="card"><div class="label" id="labelSomente">Somente Farmácia Popular</div><div class="value" id="somente">—</div><div class="delta" id="somenteInfo">—</div></div>
+<div class="card"><div class="label" id="labelValor">Valor total dos clientes FP</div><div class="value" id="valor">—</div><div class="delta" id="valorInfo">—</div></div>
+</div>
+<div class="grid">
+<div class="card chart-card"><h2>Evolução dos valores por grupo — R$</h2><canvas id="valorChart"></canvas></div>
+<div class="card chart-card"><h2>Composição da base de consumidores — quantidade de clientes</h2><canvas id="mixChart"></canvas></div>
+</div>
+<div class="card table-card"><h2>Evolução mensal</h2><table><thead><tr><th>Mês</th><th>Clientes FP</th><th>Somente FP</th><th>% Somente</th><th>FP + outras</th><th>% FP + outras</th><th>Valor FP — Somente</th><th>Valor FP — FP + outras</th><th>Valor outras formas</th><th>Valor total</th></tr></thead><tbody id="tbody"></tbody></table></div>
+<br><div class="insights"><div class="insight"><strong>Base</strong><p id="insight1">—</p></div><div class="insight"><strong>Predomínio multicanal</strong><p id="insight2">—</p></div><div class="insight"><strong>Alerta comercial</strong><p id="insight3">—</p></div></div>
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
