@@ -1,0 +1,13 @@
+
+:root{--bg:#f5f7fa;--card:#fff;--text:#172033;--muted:#667085;--border:#e4e7ec;--shadow:0 6px 24px rgba(16,24,40,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+.container{max-width:1400px;margin:auto;padding:28px}.header{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:20px}
+.title h1{margin:0 0 6px;font-size:28px}.title p{margin:0;color:var(--muted)}.badge{background:#eaf2ff;color:#175cd3;padding:9px 13px;border-radius:999px;font-weight:700;font-size:13px}
+.filters{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;align-items:center;box-shadow:var(--shadow)}
+.filters label{font-size:13px;color:var(--muted);font-weight:700}.filters select{padding:9px 35px 9px 11px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--text);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.label{font-size:13px;color:var(--muted);margin-bottom:10px}.value{font-size:27px;font-weight:800}.delta{font-size:12px;margin-top:8px;color:#16a34a}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-bottom:18px}.chart-card{height:420px}.chart-card canvas{width:100%!important;height:320px!important}
+.table-card{overflow:auto}.table-card h2,.chart-card h2{font-size:17px;margin:0 0 15px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:12px 10px;border-bottom:1px solid var(--border);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:700}
+.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.insight{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}.insight strong{display:block;margin-bottom:8px}.insight p{margin:0;color:var(--muted);line-height:1.5;font-size:14px}
+@media(max-width:900px){.cards,.insights{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}@media(max-width:600px){.container{padding:16px}.cards,.insights{grid-template-columns:1fr}.header{display:block}}
